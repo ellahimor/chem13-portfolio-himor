@@ -1,0 +1,11 @@
+AI USE DISCLOSURE
+
+Course: CHEM 13
+College of Engineering | Department of Chemical Engineering
+
+Activity: Asynchronous Activity No. 4 — Build it, Read it
+
+Student: Ella Mae E. Himor
+
+
+ChatGPT (OpenAI) was used as an auxiliary learning tool throughout the completion of this activity. I allowed the AI to guide me through the different steps of the Design of Experiments (DOE) process, explain unfamiliar concepts, and clarify instructions and procedures that I found confusing. It also helped me understand the interpretation of results, statistical outputs, and model evaluations in DOE Workbench. However, its use was primarily for guidance and clarification, while I remained responsible for performing the activities, reviewing the results, and ensuring that the information presented in this report was consistent with the module instructions and my own understanding.
